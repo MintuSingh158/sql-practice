@@ -137,20 +137,13 @@ WHERE
 
 
 # Alter - Use to change the schema
-# ADD - To add column
+# ADD COLUMN - To add column
 ALTER TABLE student
 ADD COLUMN age INT NOT NULL DEFAULT 19; 
 
-# DROP - To delete column
+# DROP COLUMN - To delete column
 ALTER TABLE student
 DROP COLUMN age;
-
-# RENAME - Use to rename table
-ALTER TABLE student
-RENAME TO std;
-
-ALTER TABLE std
-RENAME TO student;
 
 # CHANGE COLUMN - Use to rename column
 ALTER TABLE student
@@ -159,6 +152,13 @@ CHANGE COLUMN age std_age INT;
 # MODIFY COLUMN - Use to modify datatype/constraint
 ALTER TABLE student
 MODIFY age VARCHAR(2);
+
+# RENAME TO - Use to rename table
+ALTER TABLE student
+RENAME TO std;
+
+ALTER TABLE std
+RENAME TO student;
 
 # TRUNCATE - Use to delete data from table
 TRUNCATE TABLE student;
