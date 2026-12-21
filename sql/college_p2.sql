@@ -149,7 +149,7 @@ DROP COLUMN age;
 ALTER TABLE student
 CHANGE COLUMN age std_age INT;
 
-# MODIFY COLUMN - Use to modify datatype/constraint
+# MODIFY - Use to modify datatype/constraint
 ALTER TABLE student
 MODIFY age VARCHAR(2);
 
